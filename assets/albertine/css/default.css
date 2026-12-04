@@ -327,13 +327,6 @@ section { padding: 28px 0; }
 .project-row:last-of-type { padding-bottom: 0; }
 #section-designs > .row > section > .row:first-of-type { padding-top: 0; }
 #section-designs > .row > section > .row:last-of-type { padding-bottom: 0; }
-#section-publications br:last-of-type { display: none; }
-/* The hidden <br> above is still :last-child in the DOM, so the generic
-   "zero the last child's margin-bottom" rule never reaches the visually
-   last element. Zero the trailing <p> directly here. */
-#section-publications > .row > section > p:last-of-type {
-  margin-bottom: 0;
-}
 /* The "padding: 18px 0" rule below also matches the OUTER row that wraps
    the whole Misc section, pushing the section ~18px lower than its peers.
    We only want that padding on the per-design inner rows. */
@@ -551,20 +544,46 @@ section p small { color: var(--muted); opacity: 1; }
   .project-media { flex-basis: auto; max-width: 100%; }
 }
 
-/* Publications */
-#section-publications p,
-#section-publications a {
-  line-height: 1.55;
+/* Publications — reuse .project-row, smaller thumbnail */
+.pub-row { padding: 18px 0; }
+.pub-row .project-media { flex-basis: 30%; max-width: 30%; }
+.pub-row .project-body > p:first-child { margin-bottom: 0.3em; line-height: 1.4; }
+.pub-authors p, .pub-venue p { margin: 0 0 0.15em; line-height: 1.5; }
+.pub-venue { color: var(--muted); }
+.pub-placeholder {
+  aspect-ratio: 16 / 9;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: var(--radius);
+  border: 1px dashed var(--line);
+  background: var(--bg-elev);
+  color: var(--muted);
+  font-size: 1.6em;
 }
-#section-publications section > p,
-#section-publications section > a {
-  display: block;
+.pub-award {
+  display: inline-block;
+  margin-top: 0.4em;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.85em;
+  font-weight: 600;
 }
-#section-publications section h3 + p,
-#section-publications section h3 ~ * {
-  /* spacing between publication entries handled by <br> in template */
+.pub-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.6em; }
+.pub-links a {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.82em;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease);
 }
-#section-publications a:hover { color: var(--accent); }
+.pub-links a:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+@media (max-width: 640px) {
+  .pub-row .project-media { flex-basis: auto; max-width: 100%; }
+}
 
 /* Generic project title link */
 section p b a { font-weight: 600; }

@@ -28,17 +28,15 @@ profiles:
   -
     network: CV
     username:
-    url: /pdfs/CVR_072026.pdf
+    url: /pdfs/RW_final_CV_Nov2026_v2.pdf
 intro:
   # title: Hello!
   body: >
-    I'm a final year PhD Candidate in Computer Science at University of Wisconsin-Madison. I'm currently working with Prof. [Yuhang Zhao](https://www.yuhangz.com). 
-    My research interests include **Human-AI Interaction, Eye Tracking, Extended Reality, Accessibility, and Mental Health**.
-    My work spans the following areas:
-      - **Intent-Aware Interfaces:** Understanding human intents across diverse abilities and building accessible, agency-preserving everyday interfaces via multimodal AI.
-      - **Expressive GenAI Interaction:** Developing generative methods and interaction techniques for fine-grained human control over content generation & editing.
-      - **Situated Well-being:** Designing context-aware AI for just-in-time interventions to support mental well-being.
-    
-    Before Madison, I received my MS from UC San Diego where I worked with Prof. [Nadir Weibel](https://hxi.ucsd.edu/author/nadir-weibel/) and Prof. [Xinyu Zhang](http://xyzhang.ucsd.edu/). 
-    Prior to UCSD, I received my BS from Shanghai Jiao Tong University. 
+    I am a final-year PhD Candidate in Computer Science at the University of Wisconsin--Madison, advised by Prof. [Yuhang Zhao](https://www.yuhangz.com). My research lies at the intersection of Human--AI Interaction, Accessibility, and Mental Health. I investigate how AI systems can support people in engaging with personally challenging activities while respecting their abilities, agency, and judgment. My work spans three core directions:
+
+      - **Gaze-Based Intent & Difficulty Modeling**: Using accessible eye tracking to characterize how visual difficulties manifest and what coping strategies people with diverse visual abilities use, during everyday tasks like reading and image viewing.
+      - **Intent-Aware Augmentation**: Extending human ability through systems that infer implicit, in-the-moment needs during low vision reading and support nuanced, evolving intents in generative 3D design.
+      - **AI for Self-Growth & Well-Being**: Designing personalized, just-in-time interventions and trustworthy digital environments that support coping, learning, and self-understanding for people with OCD and ADHD.
+
+    Prior to UW--Madison, I earned my MS in Computer Science from UC San Diego, where I worked with Prof. [Nadir Weibel](https://hxi.ucsd.edu/author/nadir-weibel/) and Prof. [Xinyu Zhang](http://xyzhang.ucsd.edu/), and my BS from Shanghai Jiao Tong University.
     

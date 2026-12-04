@@ -10,91 +10,110 @@
 -
   type: conference
   title: > 
-    **SemanticSlider3D: Training-Free Continuous Semantic Editing for 3D Objects**
+    SemanticSlider3D: Training-Free Continuous Semantic Editing for 3D Objects
   authors: '**Ru Wang**, Rahul Jain, Koichiro Niinuma, Aakar Gupta'
   conference: >
-    *To appear at UIST '26*
+    *Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26)*
   year: 2026
+  image: /img/p5_cc_last_lr.gif
+  page: https://ruw001.github.io/semanticslider3d-page/
+  code: https://github.com/FujitsuResearch/SemanticSlider3D
+  talk: https://www.youtube.com/watch?v=C2R7Q1DqIbA
+  video: https://www.youtube.com/watch?v=ngadxEGPrfw
+  url: https://dl.acm.org/doi/10.1145/3830398.3830718
 -
   type: conference
   title: > 
-    **"It's Like Drinking from a Fire Hose": Understanding and Characterizing Video Learning Experiences for Individuals with ADHD**
+    "It's Like Drinking from a Fire Hose": Understanding and Characterizing Video Learning Experiences for Individuals with ADHD
   authors: Hanxiu 'Hazel' Zhu, Weiyu Zhang, **Ru Wang**, Yuhang Zhao
   conference: >
-    *To appear at ASSETS '26*
+    *Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26)*
   year: 2026
+  image: /img/adhd_learn.png
+  url: https://dl.acm.org/doi/full/10.1145/3797867.3829061
 -
   type: conference
   title: > 
-    **Characterizing Visual Intents for People with Low Vision through Eye Tracking**
+    Characterizing Visual Intents for People with Low Vision through Eye Tracking
   authors: '**Ru Wang**, Ruijia Chen, Anqiao Erica Cai, Zhiyuan Li, Sanbrita Mondal, Yuhang Zhao'
   conference: >
     *Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '25)*
   year: 2025
-  url: https://arxiv.org/abs/2501.14327
+  image: /img/gaze_analytic_demo_simple.gif
+  dataset: https://huggingface.co/datasets/UWMadAbility/cross-ability-visual-intent-taxonomy
+  url: https://dl.acm.org/doi/10.1145/3663547.3746391
 -
   type: conference
   title: > 
-    **"It was Mentally Painful to Try and Stop": Design Opportunities for Just-in-Time Interventions for People with Obsessive-Compulsive Disorder in the Real World**
+    "It was Mentally Painful to Try and Stop": Design Opportunities for Just-in-Time Interventions for People with Obsessive-Compulsive Disorder in the Real World
   authors: '**Ru Wang**, Kexin Zhang, Yuqing Wang, Keri Brown, Yuhang Zhao'
   conference: >
     *Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '25)*
   year: 2025
-  url: https://arxiv.org/abs/2501.13308
+  image: /img/hand_washing.gif
+  url: https://dl.acm.org/doi/full/10.1145/3663547.3746394
 -
   type: conference
   title: > 
-    **Characterizing Collective Efforts in Content Sharing and Quality Control for ADHD-relevant Content on Video-sharing Platforms**
+    Characterizing Collective Efforts in Content Sharing and Quality Control for ADHD-relevant Content on Video-sharing Platforms
   authors: >
     Hanxiu 'Hazel' Zhu, Avanthika Senthil Kumar, Sihang Zhao, **Ru Wang**, Xin Tong, Yuhang Zhao
   conference: >
     *Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '25)*
   year: 2025
-  # url: https://arxiv.org/abs/2501.14327
+  image: /img/adhd_videodata.png
+  url: https://dl.acm.org/doi/10.1145/3663547.3746387
 -
   type: conference
   title: > 
-    **PeerEdu: Bootstrapping Online Learning Behaviors via Asynchronous Area of Interest Sharing from Peer Gaze**
+    PeerEdu: Bootstrapping Online Learning Behaviors via Asynchronous Area of Interest Sharing from Peer Gaze
   authors: 'Songlin Xu, Dongyin Hu, **Ru Wang**, Xinyu Zhang'
   conference: >
     *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI '25)*
   year: 2025
+  image: /img/fol.png
+  url: https://dl.acm.org/doi/10.1145/3706598.3713480
 -
   type: conference
   title: > 
-    **GazePrompt: Enhancing Low Vision People's Reading Experience with Gaze-Aware Augmentations**
+    GazePrompt: Enhancing Low Vision People's Reading Experience with Gaze-Aware Augmentations
   authors: '**Ru Wang**, Zach Potter, Yun Ho, Daniel Killough, Linda Zeng, Sanbrita Mondal, Yuhang Zhao'
   conference: >
     *Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI '24)*
   year: 2024
+  image: /img/GazePrompt-16-9.gif
   url: https://dl.acm.org/doi/full/10.1145/3613904.3642878
   video: https://youtu.be/Ow8Y4ZEnUhY
 -
   type: conference
   title: > 
-    **Practices and Barriers of Cooking Training for Blind and Low Vision People (Poster)**
+    Practices and Barriers of Cooking Training for Blind and Low Vision People (Poster)
   authors: '**Ru Wang**, Nihan Zhou, Tam Nguyen, Sanbrita Mondal, Bilge Mutlu, Yuhang Zhao'
   conference: >
     *Proceedings of the 25th International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '23)*
   year: 2023
+  image: /img/instructions.png
   url: https://dl.acm.org/doi/10.1145/3597638.3614494
 -
   type: conference
   title: > 
-    **Understanding How Low Vision People Read using Eye Tracking**
+    Understanding How Low Vision People Read using Eye Tracking
   authors: '**Ru Wang**, Linda Zeng, Xinyong Zhang, Sanbrita Mondal, Yuhang Zhao'
   conference: >
     *Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI '23)*
   year: 2023
+  image: /img/08_reading_lens_line_switch_clip.gif
+  dataset: https://huggingface.co/datasets/UWMadAbility/cross-ability-reading-gaze
   url: https://dl.acm.org/doi/10.1145/3544548.3581213
 -
   type: conference
   title: > 
-    **Characterizing Barriers and Technology Needs in the Kitchen for Blind and Low Vision People**
+    Characterizing Barriers and Technology Needs in the Kitchen for Blind and Low Vision People
   authors: '**Ru Wang**, Nihan Zhou, Tam Nguyen, Sanbrita Mondal, Bilge Mutlu, Yuhang Zhao'
   conference: >
     *arXiv 2023*
   year: 2023
+  image: /img/low_vision_cook.jpg
   url: https://arxiv.org/abs/2310.05396
 # -
 #   type: conference
@@ -107,30 +126,31 @@
 -
   type: conference
   title: > 
-    **"I Expected to Like VR Better": Evaluating Video Conferencing and Desktop Virtual Platforms for Remote Classroom Interactions**
+    "I Expected to Like VR Better": Evaluating Video Conferencing and Desktop Virtual Platforms for Remote Classroom Interactions
   authors: Matin Yarmand, **Ru Wang**, Haowei Li, Nadir Weibel
   conference: >
     *ISLS 2024*
   year: 2023
+  image: /img/cr_m.png
+  url: https://repository.isls.org/handle/1/10578
 -
   type: conference
   title: > 
-    **ARTEMIS: A Collaborative Mixed-Reality Environment for Immersive Surgical Telementoring**
+    ARTEMIS: A Collaborative Mixed-Reality Environment for Immersive Surgical Telementoring
   authors: Danilo Gasques, Janet Johnson, Tommy Sharkey, Yuanyuan Feng, **Ru Wang**, Zhuoqun Robin Xu, Enrique Zavala, Yifei Zhang, Wanze Xie, Xinming Zhang, Konrad Davis, Michael Yip, Nadir Weibel
   conference: >
     *Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (CHI '21)*
   year: 2021
-  # pages: 405-414
-  # pdf: http://google.com
-  # pdf: /pdfs/ard_date2019.pdf
+  image: /img/artemis.png
   url: https://dl.acm.org/doi/10.1145/3411764.3445576
 -
   type: conference
   title: >
-    **Approximate Random Dropout for DNN training acceleration in GPGPU**
+    Approximate Random Dropout for DNN training acceleration in GPGPU
   authors: >
     Zhuoran Song, **Ru Wang**, Dongyu Ru, Zhenghao Peng, Hongru Huang, Hai Zhao, Xiaoyao Liang, Li Jiang
   conference: >
     *2019 Design, Automation & Test in Europe Conference & Exhibition (DATE 2019)*
   year: 2019
+  image: /img/rdo.png
   url: https://ieeexplore.ieee.org/abstract/document/8715135

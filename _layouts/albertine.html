@@ -75,7 +75,6 @@ http://en.wikipedia.org/wiki/Albertine_owlet
           <nav class="site-nav" id="siteNav" aria-label="Section navigation">
             <a href="#section-about">About</a>
             {% if site.data.news.size > 0 %}<a href="#section-news">News</a>{% endif %}
-            {% if site.data.projects.size > 0 %}<a href="#section-projects">Projects</a>{% endif %}
             {% if site.data.publications.size > 0 %}<a href="#section-publications">Publications</a>{% endif %}
             {% if site.data.designs.size > 0 %}<a href="#section-designs">Misc.</a>{% endif %}
           </nav>
@@ -208,86 +207,49 @@ http://en.wikipedia.org/wiki/Albertine_owlet
   </div>
   {% endif %}
 
-  {% if site.data.projects.size > 0 %}
-  <!-- ==================== -->
-  <!-- PROJECTS -->
-  <!-- ==================== -->
-  <div class="container reveal" id="section-projects">
-    <div class="row">
-      <section class="col-md-12">
-        <h3>Projects</h3>
-
-        {% assign counter = 0 %}
-        {% for project in site.data.projects %}
-          <div class="project-row">
-            <div class="project-media">
-              {% if project.url %}
-                <a href="{{ project.url }}">
-                  <img src="{{ site.baseurl }}{{ project.image }}" class="img-responsive img-thumbnail" alt="{{ project.name }}">
-                </a>
-              {% else %}
-                <img src="{{ site.baseurl }}{{ project.image }}" class="img-responsive img-thumbnail" alt="{{ project.name }}">
-              {% endif %}
-            </div>
-            <div class="project-body">
-              <p>
-                <b>
-                  {% if project.url %}
-                    <a href="{{ project.url }}">{{ project.name }}</a>
-                  {% else %}
-                    {{ project.name }}
-                  {% endif %}
-                  {% if project.video %}
-                    <a href="{{ project.video }}" target="_blank" aria-label="Watch video"><i class="fa-brands fa-youtube"></i></a>
-                  {% endif %}
-                </b>
-              </p>
-              {{ project.description | markdownify }}
-            </div>
-          </div>
-          {% assign counter = counter | plus:1 %}
-        {% endfor %}
-      </section>
-    </div>
-  </div>
-  {% endif %}
-
   {% if site.data.publications.size > 0 %}
   <!-- ==================== -->
-  <!-- PAPERS -->
+  <!-- PUBLICATIONS -->
   <!-- ==================== -->
   <div class="container reveal" id="section-publications">
     <div class="row">
       <section class="col-md-12">
         <h3>Publications</h3>
 
-        {% for publication in site.data.publications %}
-          {% if publication.url %}
-            <a href="{{ publication.url }}" target="_blank">
-              {{ publication.title | markdownify }}
-            </a>
-          {% else %}
-            {{ publication.title | markdownify }}
-          {% endif %}
-
-          {{ publication.authors | markdownify }}
-          {% case publication.type %}
-            {% when 'conference' %}
-              {{ publication.conference | markdownify }}
-            {% when 'dissertation' %}
-              {{ publication.publisher }}
-            {% when 'journal' %}
-              {{ publication.journal }},
-              {{ publication.volume }},
-              {{ publication.issue }},
-              {{ publication.pages }}
-            {% when 'magazine' %}
-              {{ publication.magazine }},
-              {{ publication.volume }},
-              {{ publication.issue }},
-              {{ publication.pages }}
-          {% endcase %}
-          <br>
+        {% for pub in site.data.publications %}
+          {% assign main = pub.page | default: pub.url %}
+          <div class="project-row pub-row">
+            <div class="project-media">
+              {% if pub.image %}
+                {% if main %}<a href="{{ main }}" target="_blank">{% endif %}
+                <img src="{{ site.baseurl }}{{ pub.image }}" class="img-responsive img-thumbnail" alt="{{ pub.title | strip }}">
+                {% if main %}</a>{% endif %}
+              {% else %}
+                <div class="pub-placeholder" aria-hidden="true"><i class="fa-regular fa-file-lines"></i></div>
+              {% endif %}
+            </div>
+            <div class="project-body">
+              <p>
+                <b>
+                  {% if main %}<a href="{{ main }}" target="_blank">{{ pub.title | strip }}</a>{% else %}{{ pub.title | strip }}{% endif %}
+                </b>
+              </p>
+              <div class="pub-authors">{{ pub.authors | markdownify }}</div>
+              <div class="pub-venue">{{ pub.conference | markdownify }}</div>
+              {% if pub.award %}<span class="pub-award"><i class="fa-solid fa-award"></i> {{ pub.award }}</span>{% endif %}
+              {% if pub.url or pub.page or pub.video or pub.talk or pub.code or pub.dataset or pub.slides %}
+              <div class="pub-links">
+                {% if pub.url %}<a href="{{ pub.url }}" target="_blank"><i class="fa-regular fa-file-lines"></i> Paper</a>{% endif %}
+                {% if pub.page %}<a href="{{ pub.page }}" target="_blank"><i class="fa-solid fa-house"></i> Project Page</a>{% endif %}
+                {% if pub.video %}<a href="{{ pub.video }}" target="_blank"><i class="fa-brands fa-youtube"></i> Video</a>{% endif %}
+                {% if pub.talk %}<a href="{{ pub.talk }}" target="_blank"><i class="fa-solid fa-microphone"></i> Talk</a>{% endif %}
+                {% if pub.code %}<a href="{{ pub.code }}" target="_blank"><i class="fa-brands fa-github"></i> Code</a>{% endif %}
+                {% if pub.dataset %}<a href="{{ pub.dataset }}" target="_blank"><i class="fa-solid fa-database"></i> Dataset</a>{% endif %}
+                {% if pub.slides %}<a href="{{ pub.slides }}" target="_blank"><i class="fa-regular fa-file-powerpoint"></i> Slides</a>{% endif %}
+              </div>
+              {% endif %}
+            </div>
+          </div>
         {% endfor %}
       </section>
     </div>
